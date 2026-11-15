@@ -5,8 +5,9 @@ import { name, headline, education, skills, contact } from './cv';
 
 export const SITE_URL = 'https://suchanek.dev';
 
-// Titulky drž do ~60 znaků, popisy do ~155.
-export const defaultTitle = 'Mariusz Suchanek – vývojář webových aplikací a junior PM';
+// Titulky drž do ~60 znaků, popisy do ~155. Doména v titulku úvodu pomáhá na dotazy
+// typu „suchanek dev“, které jinak vyhrává GitHub repo se stejným názvem.
+export const defaultTitle = 'Mariusz Suchanek – vývojář webových aplikací | suchanek.dev';
 
 // Náhled při sdílení (LinkedIn, Messenger, WhatsApp…). Generuje ho scripts/generate-assets.sh.
 export const ogImage = {
@@ -44,6 +45,7 @@ const website = {
   '@id': WEBSITE_ID,
   url: `${SITE_URL}/`,
   name: 'suchanek.dev',
+  alternateName: name,
   inLanguage: 'cs',
   author: { '@id': PERSON_ID },
 };
