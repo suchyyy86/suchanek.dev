@@ -24,7 +24,7 @@ Při spouštění dev serveru agentem použij `astro dev --background` (správa:
 | Barvy, typografie, animace | `src/styles/global.css` |
 | Layout, menu, patička | `src/layouts/Base.astro` |
 
-Web má teď jen **Úvod** a **CV**. Projekty (včetně mapy cest a detailu Digitální dvojče budovy) jsou
+Web má veřejně jen **Úvod**. CV je skryté v `src/pages/_cv.astro` a nesmí se bez výslovného požadavku zveřejnit. Údaje z CV nepatří ani do veřejných strukturovaných dat. Projekty (včetně mapy cest a detailu Digitální dvojče budovy) jsou
 hotové, ale schované: Astro nesestavuje složky začínající podtržítkem. Zveřejnění = přejmenovat
 `src/pages/_projekty` zpět na `src/pages/projekty` a vrátit položku do `nav` v `src/layouts/Base.astro`.
 

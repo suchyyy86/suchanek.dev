@@ -13,7 +13,7 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) => !/\/404\/?$/.test(page),
+      filter: (page) => !/\/(?:404|cv)(?:\.html)?\/?$/.test(page),
     }),
   ],
 });

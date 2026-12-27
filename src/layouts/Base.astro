@@ -44,7 +44,6 @@ const ogImageUrl = new URL(ogImage.path, SITE_URL).href;
 // Projekty jsou zatím skryté (src/pages/_projekty). Až se vrátí, přidej sem { href: '/projekty', label: 'Projekty' }.
 const nav = [
   { href: '/', label: 'Úvod' },
-  { href: '/cv', label: 'CV' },
 ];
 
 const isActive = (href: string) => (href === '/' ? path === '/' : path.startsWith(href));

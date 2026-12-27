@@ -1,7 +1,7 @@
 // SEO: výchozí titulek, náhledový obrázek a strukturovaná data (schema.org JSON-LD).
-// Údaje o osobě se berou z cv.ts a site.ts, aby web, CV a schema říkaly totéž.
+// Veřejná metadata obsahují jen informace zveřejněné na úvodu.
 import { site } from './site';
-import { name, headline, education, skills, contact } from './cv';
+const name = site.name;
 
 export const SITE_URL = 'https://suchanek.dev';
 
@@ -14,7 +14,7 @@ export const ogImage = {
   path: '/og.png',
   width: 1200,
   height: 630,
-  alt: `${name} – ${headline.join(' | ')}`,
+  alt: `${name} – vývojář a projektový manažer`,
 };
 
 const PERSON_ID = `${SITE_URL}/#person`;
@@ -28,15 +28,7 @@ const person = {
   familyName: 'Suchanek',
   url: `${SITE_URL}/`,
   email: `mailto:${site.email}`,
-  jobTitle: headline,
-  worksFor: { '@type': 'Organization', name: 'Railsformers', url: 'https://railsformers.com' },
-  alumniOf: [
-    { '@type': 'CollegeOrUniversity', name: education[0].school },
-    { '@type': 'HighSchool', name: education[1].school },
-  ],
-  address: { '@type': 'PostalAddress', addressLocality: contact.location, addressCountry: 'CZ' },
-  knowsLanguage: ['cs', 'pl', 'en'],
-  knowsAbout: skills,
+  jobTitle: ['Vývojář', 'Projektový manažer'],
   sameAs: [site.linkedin, site.github],
 };
 
